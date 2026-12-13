@@ -1,0 +1,14 @@
+Origin: Relaydesk
+Label: Relaydesk
+Suite: stable
+Codename: stable
+Date: Sun, 13 Dec 2026 15:22:57 GMT
+Architectures: amd64
+Components: main
+Description: Relaydesk Hub public APT repository
+SHA256:
+ 3afc7c735ca5cc0c1b2225317efc803b34ae03c5d5a42e52e0aa9e5e85a6aca6 676 main/binary-amd64/Packages
+ f2fcf259c88bce209201169d233d413233e5861fbd7d1c95fb62a26e75c21295 485 main/binary-amd64/Packages.gz
+SHA512:
+ 8ec64bddca5ada606baf45d3ee1ea39e46cab98ef7de1e5cd82a0a5ec11300130da25e1e49ea6a16f2643c31dea02d3d6a56d0df415432824491554c29c5e281 676 main/binary-amd64/Packages
+ 696f45b38405a23cbbb93bfa7bcce63a7f97e1200ddc9a852b65e4c2379a9ce77ca5d8b56adecbbc0171dd6c69a6c7ae0a3782082b348e4d9c86d66c842aa792 485 main/binary-amd64/Packages.gz

@@ -1,0 +1,14 @@
+Package: relaydesk
+Architecture: amd64
+Version: 2.0
+Maintainer: Relaydesk <83851066+AmirNaderi1997@users.noreply.github.com>
+Depends: libc6 (>= 2.36), libgcc-s1, zlib1g, libstdc++6
+Filename: pool/main/r/relaydesk/relaydesk_2.0_amd64.deb
+Size: 24216868
+MD5sum: d0475dcc26d952e49e22f7b85d62127b
+SHA1: 2ea01a13a6aaaefe35dbfbfef8b6f08b7f962db8
+SHA256: b62b0e90fc88625cdef6fbab59d84ada40c6ee60a0a75255e7f5826e4b4708ae
+SHA512: 6c42bbf2034356bd6e97d3a4547de898f6b31a83b86969f4063b47bed599130ddebd3c8e31313a34d326d3b3d87d7ba0bba2dc212572f6a1110d43c55c01ee9a
+Description: Relaydesk local tunnel management workspace
+ Runs a desktop browser interface on loopback for the current user.
+

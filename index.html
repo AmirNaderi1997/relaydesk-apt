@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Relaydesk Hub · APT</title><style>body{margin:6vh auto;padding:0 5%;max-width:52rem;color:#211b41;font:17px/1.6 system-ui}pre{padding:1.2em;white-space:pre-wrap;overflow-wrap:anywhere;background:#f1eeff;border-radius:12px;font:14px/1.65 monospace}a{color:#5130be}h1{line-height:1.2}</style><main><a href="https://proxy.nsip.cam/">Relaydesk Hub</a><h1>Install with APT</h1><p>Debian 12+ and Ubuntu 24.04+ · amd64</p><p dir="rtl" lang="fa">این دستورها را در ترمینال اجرا کنید. پس از نصب، دستور relaydesk را با حساب معمولی اجرا کنید.</p><pre>sudo apt-get update &amp;&amp; sudo apt-get install -y ca-certificates wget
+(
+  set -e
+  work=$(mktemp -d)
+  trap &#x27;rm -rf &quot;$work&quot;&#x27; EXIT
+  wget -O &quot;$work/relaydesk.gpg&quot; https://amirnaderi1997.github.io/relaydesk-apt/relaydesk.gpg
+  echo &quot;5811a640bbd36803bb3c93c2bca7771d4a3ccdda662cf5a85f2addcac283ffaa  $work/relaydesk.gpg&quot; | sha256sum -c -
+  sudo install -d -m 0755 /etc/apt/keyrings
+  sudo install -m 0644 &quot;$work/relaydesk.gpg&quot; /etc/apt/keyrings/relaydesk.gpg
+  echo &#x27;deb [arch=amd64 signed-by=/etc/apt/keyrings/relaydesk.gpg] https://amirnaderi1997.github.io/relaydesk-apt/ stable main&#x27; | sudo tee /etc/apt/sources.list.d/relaydesk.list
+  sudo apt-get update
+  sudo apt-get install relaydesk
+)
+</pre><p>Run <code>relaydesk</code> as a regular user to start the local app.</p><a href="https://github.com/AmirNaderi1997/relaydesk-apt">Signing key, updates and removal</a></main></html>
